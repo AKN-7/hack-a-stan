@@ -105,7 +105,6 @@ Put the function name and serve URL into `.env`. See [SETUP-CHECKLIST.md](./SETU
 ## Notes
 
 - **Remotion versions** — all `@remotion/*` packages are pinned to `4.0.409`. Do not mix versions.
-- **`whisper.cpp` submodule** — vendored but unused; transcription goes through Deepgram. Safe to ignore or remove locally.
 - **Sample media** — optional dev fixtures via `scripts/sync-sample-media.sh` (see script for paths).
 
 ## License
