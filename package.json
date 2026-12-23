@@ -8,7 +8,9 @@
 		"start": "next start",
 		"lint": "next lint",
 		"format": "biome format . --write",
-		"create-subtitles": "node sub.mjs"
+		"create-subtitles": "node sub.mjs",
+		"cf:build": "opennextjs-cloudflare build",
+		"cf:deploy": "wrangler deploy --no-autoconfig --keep-vars"
 	},
 	"dependencies": {
 		"@ai-sdk/openai": "^3.0.64",
@@ -29,6 +31,7 @@
 		"@google/generative-ai": "^0.24.1",
 		"@hookform/resolvers": "^3.9.0",
 		"@interactify/toolkit": "^1.0.0",
+		"@opennextjs/cloudflare": "^1.21.2",
 		"@radix-ui/react-accordion": "^1.2.11",
 		"@radix-ui/react-avatar": "^1.1.9",
 		"@radix-ui/react-checkbox": "^1.3.3",
@@ -83,7 +86,7 @@
 		"lucide-react": "^0.511.0",
 		"motion": "^12.12.1",
 		"nanoid": "^5.1.5",
-		"next": "16.1.4",
+		"next": "16.5.3",
 		"next-themes": "^0.4.6",
 		"react": "^19.0.0",
 		"react-dom": "^19.0.0",
@@ -102,6 +105,7 @@
 		"tailwind-merge": "^3.3.0",
 		"tinycolor2": "^1.6.0",
 		"vaul": "^1.1.2",
+		"wrangler": "^4.177.0",
 		"zod": "^3.25.76",
 		"zustand": "^5.0.4"
 	},

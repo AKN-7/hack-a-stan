@@ -1,0 +1,17 @@
+{
+	"name": "hack-a-stan-2c6s-web",
+	"main": ".open-next/worker.js",
+	"compatibility_date": "2026-12-01",
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"assets": {
+		"directory": ".open-next/assets",
+		"binding": "ASSETS"
+	},
+	"services": [
+		{
+			"binding": "WORKER_SELF_REFERENCE",
+			"service": "hack-a-stan-2c6s-web"
+		}
+	],
+	"minify": true
+}

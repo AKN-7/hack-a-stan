@@ -43,3 +43,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Cloudflare build artifacts
+.wrangler/
+.open-next/
+.dev.vars*
